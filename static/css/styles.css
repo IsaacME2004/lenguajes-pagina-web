@@ -80,3 +80,13 @@ article{
   width: 300px;
   border-radius: 8px;
 }
+
+ .btn {
+    width: 100%;
+    margin-bottom: 8px;
+  }
+
+  h1, h2 {
+  color: #ff2a6d;
+  text-transform: uppercase;
+}
