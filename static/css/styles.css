@@ -66,3 +66,17 @@ article{
         width: auto;
     }
 }
+
+.galeria {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: center;
+  align-items: center;
+}
+
+.galeria img,
+.galeria video {
+  width: 300px;
+  border-radius: 8px;
+}
